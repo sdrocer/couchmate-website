@@ -7,6 +7,17 @@
 <meta name="description" content="Control movies and shows on your Mac from the sofa: play, pause, skip, Skip Intro, a sleep timer, a trackpad and a keyboard on your iPhone or iPad.">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
+<!-- Smart App Banner: Safari on iPhone and iPad shows an "Open/Get" bar for Couchmate at the top. -->
+<meta name="apple-itunes-app" content="app-id=6824652268">
+<!-- Link previews (iMessage, Reddit, X, LinkedIn, Bluesky, Slack). -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://getcouchmate.app/">
+<meta property="og:title" content="Couchmate - Movie Remote">
+<meta property="og:description" content="Skip the intro from the sofa. Play, pause, skip, a trackpad, a keyboard and a sleep timer for your Mac, on your iPhone or iPad.">
+<meta property="og:image" content="https://getcouchmate.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   /* No external fonts or scripts: the page loads nothing from other servers. */
   :root {
@@ -53,10 +64,12 @@
   h1 { font-size: clamp(36px, 4.6vw, 56px); line-height: 1.05; letter-spacing: -0.025em; margin: 22px 0 14px; text-wrap: balance; }
   .lede { color: var(--muted); font-size: 19px; margin: 0 0 28px; }
   .points span, .private p, .price p { text-wrap: pretty; }
-  .soon {
+  .soon, .store {
     display: inline-block; padding: 14px 30px; border-radius: 999px;
     background: var(--button); color: var(--button-ink); font-weight: 600;
   }
+  .store { text-decoration: none; }
+  .store:hover { opacity: 0.85; }
   .helper { margin: 14px 0 0; font-size: 15px; color: var(--muted); }
   .photo { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 62% 50%; border-radius: 24px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.25); }
 
@@ -100,8 +113,7 @@
     <img class="icon" src="icon.png" alt="Couchmate app icon" width="96" height="96">
     <h1>The remote for&nbsp;your&nbsp;Mac.</h1>
     <p class="lede">For movies and shows from the sofa. Play, pause and skip, skip the intro with one tap, and a trackpad and keyboard for the rest. On your iPhone, and your&nbsp;iPad&nbsp;too.</p>
-    <!-- At launch: replace this with the App Store link and Apple's badge. -->
-    <span class="soon">Coming soon to the App Store</span>
+    <a class="store" href="https://apps.apple.com/app/id6824652268">Download on the App Store</a>
     <p class="helper">Needs the free <a href="mac/">Couchmate Helper for Mac</a>.</p>
     </div>
     <img class="photo" src="img/sofa.webp" width="1376" height="768" alt="A woman on the sofa uses Couchmate on her iPhone to control a film playing on her MacBook">
@@ -170,7 +182,7 @@
 
   <section class="price">
     <p>Free to download, with every feature free for 14 days. After that, play/pause and volume stay free, and a one-time unlock adds the rest. No subscription.</p>
-    <span class="soon">Coming soon to the App Store</span>
+    <a class="store" href="https://apps.apple.com/app/id6824652268">Download on the App Store</a>
   </section>
 
   <footer>
